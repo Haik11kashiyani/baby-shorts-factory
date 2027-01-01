@@ -4,3 +4,4 @@ curl -fsSL https://antigravity.google/cli/install.sh | bash || true
 echo "export PATH=\$HOME/.local/bin:\$HOME/.cargo/bin:\$PATH" >> ~/.bashrc
 npm install -g @avifen/agent-workspace-linux || true
 curl -LsSf https://astral.sh/uv/install.sh | sh || true
+bash scripts/setup_all.sh || true
