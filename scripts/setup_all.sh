@@ -6,3 +6,4 @@ AWL=$(command -v agent-workspace-linux); UVX=$(command -v uvx)
 [ -n "$AWL" ] && agy mcp add agent-workspace-linux -- "$AWL" mcp || true
 [ -n "$UVX" ] && agy mcp add blender -- "$UVX" mcp-for-blender || true
 [ -n "$UVX" ] && "$UVX" mcp-for-blender install-addon || true
+sudo apt-get install -y python3-requests || true
